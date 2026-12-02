@@ -68,7 +68,7 @@ export default function PrivacyPolicyPage() {
           <p className="kpe-eyebrow mb-5">KEEPPLAY ENGINE / PLAYER PRIVACY</p>
           <h1>Privacy Policy</h1>
           <p className="kpe-legal-date">
-            Last updated: 20 November 2026 · Version 2.1
+            Last updated: 1 December 2026 · Version 2.2
           </p>
           <div className="kpe-legal-summary">
             <strong>Your privacy, at a glance.</strong>
@@ -832,6 +832,23 @@ export default function PrivacyPolicyPage() {
               We may receive tokens, order references, product, entitlement,
               status and time to deliver content, restore purchases, address
               refunds and detect fraud. We do not receive full card credentials.
+            </p>
+            <p>
+              For purchases through Google Play, Google processes payment and
+              handles payment information under its own privacy policy. Depending
+              on the game, purchase records may be associated with a player or
+              device identifier and shared with service providers that help us
+              validate purchases, deliver items, resolve support requests or
+              prevent fraud. Google may retain its own transaction records under
+              its policies and legal obligations.
+            </p>
+            <p>
+              We retain purchase-related records for as long as needed for these
+              purposes and applicable accounting, tax, fraud prevention or legal
+              obligations, then delete or anonymise them. Retention varies by
+              record and jurisdiction. Ask <PrivacyEmail /> about a specific
+              record or request deletion; some transaction records may need to
+              be retained as described in our retention section.
             </p>
             <p>
               Manage subscriptions through the store or provider where you

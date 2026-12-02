@@ -32,7 +32,7 @@ export default function TermsOfServicePage() {
         <article className="kpe-legal">
           <p className="kpe-eyebrow mb-5">KEEPPLAY ENGINE / PLAYER TERMS</p>
           <h1>Terms of Service</h1>
-          <p className="kpe-legal-date">Last updated: 20 November 2026 · Version 3.1</p>
+          <p className="kpe-legal-date">Last updated: 1 December 2026 · Version 3.2</p>
           <div className="kpe-legal-summary"><strong>Terms at a glance.</strong><p>Our games are for personal entertainment. Some may offer advertising, optional purchases or subscriptions. Virtual items have no real-world monetary value. Your privacy choices and applicable consumer rights remain protected.</p></div>
           <nav className="kpe-legal-toc" aria-label="Terms of service contents"><h2>Find what you need</h2><ol>{sections.map(([id, title]) => <li key={id}><a href={`#${id}`}>{title}</a></li>)}</ol></nav>
           <Section id="introduction" title="1. Introduction">
@@ -53,12 +53,16 @@ export default function TermsOfServicePage() {
           <Section id="purchases" title="5. In-app purchases and virtual items">
             <p>Some games may offer optional purchases of virtual currency, items or features through an authorised app store. Prices and applicable taxes are displayed before purchase. Virtual items are licensed for use within the relevant game, are not property or real money, and cannot be exchanged for real-world value. Availability and use may be subject to platform and game rules.</p>
             <p>Purchases are processed by the platform, whose payment terms also apply. Keep your device and account secure against unauthorised purchases. Nothing in these Terms limits rights granted by applicable consumer law.</p>
+            <p>For Google Play purchases, the price and purchase details are shown in the game and Google Play checkout before you confirm. The purchase is charged to the payment method associated with your Google Play account. Some items are consumable and may not be restored after use; others may be restored using the same store account, where supported. Availability can vary by game, device and region. Virtual items cannot be transferred between games or accounts unless the game expressly allows it.</p>
+            <p>If a purchase is missing, first check that you are using the Google Play account used to buy it and use any restore option offered by the game. If you still need help, email <a href="mailto:support@keepplayengine.com">support@keepplayengine.com</a> with the game title, platform, description and Google Play order ID. Do not send passwords or full payment-card details.</p>
           </Section>
           <Section id="subscriptions" title="6. Subscriptions">
             <p>If a Service offers a subscription, its price, duration, renewal and cancellation terms will be shown before you subscribe. Subscriptions may renew automatically unless cancelled through the platform by its stated deadline. Manage or cancel them in the account used to subscribe. Uninstalling a game or deleting an account does not automatically cancel a subscription.</p>
+            <p>For a Google Play subscription, you can review, manage or cancel it in <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a> using the Google account that purchased it. Unless otherwise disclosed or required by law, cancellation stops the next renewal and access continues until the end of the current paid period. Any trial, introductory price and subsequent renewal price will be disclosed before purchase.</p>
           </Section>
           <Section id="refunds" title="7. Refunds and consumer rights">
             <p>Request refunds through the app store or payment platform used for the purchase, subject to its procedures and applicable law. You may have cancellation, refund or other statutory rights, including rights relating to digital content; these Terms do not exclude or restrict them.</p>
+            <p>For a Google Play purchase, you can request a refund through <a href="https://support.google.com/googleplay/answer/2479637">Google Play's refund process</a> or contact us at <a href="mailto:support@keepplayengine.com">support@keepplayengine.com</a> with your game title and order ID. We review requests in accordance with applicable law and the circumstances of the purchase. A refund or reversal may result in removal of the corresponding entitlement, subject to applicable law.</p>
           </Section>
           <Section id="advertising" title="8. Advertising and third-party services">
             <p>Our games use Yodo1 Managed Advertisement Services (MAS) mediation for in-app advertising. Yodo1 connects advertising opportunities with participating ad networks and other partners. Games may also use Google Analytics for Firebase for analytics and advertising purposes, as described in our <Link href="/privacy-policy">Privacy Policy</Link>.</p>
